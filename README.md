@@ -16,4 +16,4 @@ KI-Modelle (ONNX) für FlipsiColor — KI-gestützte Bild- & Videofarbkorrektur.
 
 ## Version
 
-v0.1 — Initial Release
+v0.2 — Gültige ONNX-Modelle
